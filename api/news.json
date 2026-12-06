@@ -1,13 +1,189 @@
 {
-  "fetched_at": "2026-11-29T09:59:48.011Z",
+  "fetched_at": "2026-12-06T10:03:17.540Z",
   "count": 40,
   "articles": [
     {
-      "title": "Flu Vaccines After a Heart Attack; Pain Across Decades and the Globe",
-      "link": "https://www.medpagetoday.com/podcasts/healthwatch/124065",
+      "title": "Tracking Measles Virus Evolution and Transmission; Social Trust and Life Expectancy",
+      "link": "https://www.medpagetoday.com/podcasts/healthwatch/124148",
       "description": "(MedPage Today) -- TTHealthWatch is a weekly podcast from Texas Tech. In it, Elizabeth Tracey, director of electronic media for Johns Hopkins Medicine in Baltimore, and Rick Lange, MD, president of Texas Tech Health El",
-      "pubDate": "2026-11-28T19:00:00.000Z",
+      "pubDate": "2026-12-05T19:00:00.000Z",
       "source": "MedPage Today",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Susan Lee steps down, but she&#8217;s not stepping away",
+      "link": "https://marylandmatters.org/2026/12/05/susan-lee-steps-down-but-shes-not-stepping-away/",
+      "description": "Former Maryland Secretary of State Susan Lee was the first Asian American to hold that post, as well as being the first in many roles over her 20 years of public service, but she said Friday she doesn't want that to be h",
+      "pubDate": "2026-12-05T13:20:05.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Gov. Wes Moore proposes additional state funding to combat hate crimes",
+      "link": "https://marylandmatters.org/2026/12/04/gov-wes-moore-proposes-additional-state-funding-to-combat-hate-crimes/",
+      "description": "Although Maryland faces a potential $3 billion budget shortfall, Gov. Wes Moore said Friday that at least one financial commitment his office will make is to combat hate. Moore announced the funding priority at the annua",
+      "pubDate": "2026-12-04T19:58:30.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "<![CDATA[FDA Approves Higher-Dose Semaglutide Pill for Type 2 Diabetes]]>",
+      "link": "https://www.drugtopics.com/view/fda-approves-higher-dose-semaglutide-pill-for-type-2-diabetes",
+      "description": "<![CDATA[A new top dose and a Rybelsus-to-Ozempic switch may put pharmacists at the center of oral GLP-1 counseling.]]>",
+      "pubDate": "2026-12-04T14:30:00.000Z",
+      "source": "Drug Topics",
+      "category": "GLP-1 & Weight"
+    },
+    {
+      "title": "Advocacy groups are starting to lay out legislative priorities for upcoming session",
+      "link": "https://marylandmatters.org/2026/12/04/advocacy-groups-are-starting-to-lay-out-legislative-priorities-for-upcoming-session/",
+      "description": "With less than six weeks left until the Maryland General Assembly convenes for its 2027 legislative session, some advocacy groups are already laying out their lists of legislative priorities for when lawmakers return to",
+      "pubDate": "2026-12-04T10:00:33.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Maryland one of five states, and District, at top of rankings for traffic safety laws",
+      "link": "https://marylandmatters.org/2026/12/03/maryland-one-of-five-states-and-district-at-top-of-rankings-for-traffic-safety-laws/",
+      "description": "An annual state-by-state report on traffic safety laws ranks Maryland and Washington, D.C., among the top jurisdictions in the nation for their adoption of measures that aim to reduce roadway deaths and injuries.",
+      "pubDate": "2026-12-04T02:59:45.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "<![CDATA[FDA Approves Higher 25-mg Dose of Oral Semaglutide for Type 2 Diabetes]]>",
+      "link": "https://www.pharmacytimes.com/view/fda-approves-higher-25-mg-dose-of-oral-semaglutide-for-type-2-diabetes",
+      "description": "<![CDATA[The FDA approval of 25-mg oral semaglutide expands treatment options for adults with type 2 diabetes, with expert commentary highlighting patient selection, tolerability, and pharmacist counseling considerations",
+      "pubDate": "2026-12-03T15:48:26.000Z",
+      "source": "Pharmacy Times",
+      "category": "GLP-1 & Weight"
+    },
+    {
+      "title": "<![CDATA[Menopause Hormone Therapy Dispensing More Than Doubles Since 2023]]>",
+      "link": "https://www.drugtopics.com/view/menopause-hormone-therapy-dispensing-more-than-doubles-since-2023",
+      "description": "<![CDATA[As menopause hormone therapy demand climbs, pharmacists can guide patients through formulation choices and supply gaps.]]>",
+      "pubDate": "2026-12-03T15:05:00.000Z",
+      "source": "Drug Topics",
+      "category": "Hormones"
+    },
+    {
+      "title": "Maryland begins fining drivers who don’t register their cars in-state in time",
+      "link": "https://marylandmatters.org/2026/12/02/maryland-begins-fining-drivers-who-dont-register-their-cars-in-state-in-time/",
+      "description": "The state has long required that people register their cars in Maryland within 60 days of moving here, but a new law lets the state begin warning and then issuing fines for scofflaws. The law kicked in Tuesday, after a 6",
+      "pubDate": "2026-12-03T02:11:32.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Purple Line may not open until summer 2028, though officials still pushing for end of next year",
+      "link": "https://marylandmatters.org/2026/12/02/purple-line-may-not-open-until-summer-2028-though-officials-still-pushing-for-end-of-next-year/",
+      "description": "Maryland transit officials said they're still hoping to have the long-awaited Purple Line open and operating by the end of 2027, but the latest estimate puts the opening seven months later, sometime in late July 2028, du",
+      "pubDate": "2026-12-03T01:41:42.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Federal judge orders pause on warrantless ICE arrests in Maryland",
+      "link": "https://marylandmatters.org/2026/12/02/federal-judge-orders-pause-on-warrantless-ice-arrests-in-maryland/",
+      "description": "A federal judge on Wednesday ordered immigration enforcement officers to halt the practice of “warrantless arrest” of Marylanders suspected of being in the country illegally, and certified a lawsuit against ICE as a clas",
+      "pubDate": "2026-12-03T00:13:35.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "<![CDATA[Tirzepatide Reduces BMI by Approximately 18.5% in Adolescents With Obesity]]>",
+      "link": "https://www.pharmacytimes.com/view/tirzepatide-reduces-bmi-by-approximately-18-5-in-adolescents-with-obesity",
+      "description": "<![CDATA[In the phase 3 SURMOUNT-ADOLESCENTS trial, more than half of adolescents receiving tirzepatide fell below the BMI threshold for obesity at 72 weeks.]]>",
+      "pubDate": "2026-12-02T15:45:00.000Z",
+      "source": "Pharmacy Times",
+      "category": "GLP-1 & Weight"
+    },
+    {
+      "title": "Maryland officials: Delay PJM auction so customers don’t pay to power data centers",
+      "link": "https://marylandmatters.org/2026/12/02/maryland-opc-ferc-filing-delay-pjm-auction/",
+      "description": "The nation’s largest electric grid operator, PJM Interconnection, should delay next week's auction for power capacity — or else customers throughout the region will be stuck paying billions for data centers’ power demand",
+      "pubDate": "2026-12-02T15:36:24.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Maryland campaign treasurer pleads guilty in embezzlement scheme",
+      "link": "https://marylandmatters.org/2026/12/02/james-appeal-campaign-treasurer-guilty-plea/",
+      "description": "A Maryland political campaign treasurer who worked for Republican candidates has pleaded guilty to wire fraud in connection with charges he embezzled campaign funds to help refinance a loan for his yacht.",
+      "pubDate": "2026-12-02T08:49:32.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Van Hollen: Senate majority leader ‘race was never about one person’",
+      "link": "https://marylandmatters.org/2026/12/02/van-hollen-senate-majority-leader-race-was-never-about-one-person/",
+      "description": "Had Sen. Chris Van Hollen won his bid for Senate majority leader, it could have been a boon for Maryland, but his loss Tuesday to Sen. Chuck Schumer (D-N.Y.) is not likely to result in any blowback for Van Hollen or the",
+      "pubDate": "2026-12-02T08:19:33.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Gun control groups, Maryland Democrats defend state&#8217;s ban on assault weapons, ahead of hearing",
+      "link": "https://marylandmatters.org/2026/12/02/anti-gun-groups-maryland-democrats-defend-states-ban-on-assault-weapons-ahead-of-hearing/",
+      "description": "As the U.S. Supreme Court hears a case that could upend states' assault weapons bans, gun-control advocates and Democratic leaders gathered Tuesday to say that Maryland's 13-year-old ban on assault weapons has protected",
+      "pubDate": "2026-12-02T08:17:43.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Schumer defeats Van Hollen in closed-door vote for US Senate majority leader",
+      "link": "https://marylandmatters.org/2026/12/01/repub/schumer-defeats-van-hollen-in-closed-door-vote-for-us-senate-majority-leader/",
+      "description": "New York U.S. Sen. Chuck Schumer won the race to become the chamber’s next majority leader during a closed-door vote Tuesday, fending off a challenge from Maryland’s Chris Van Hollen. Both stood and called for party unit",
+      "pubDate": "2026-12-01T16:32:21.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Kagan to leave Maryland Senate, take over as secretary of state",
+      "link": "https://marylandmatters.org/2026/12/01/kagan-to-leave-md-senate-to-take-over-as-secretary-of-state/",
+      "description": "Sen. Cheryl Kagan (D-Montgomery), who recently won a fourth term in the Maryland Senate, will resign her seat to become secretary of state, succeeding Susan Lee, another former Montgomery County senator, who resigned las",
+      "pubDate": "2026-12-01T15:06:07.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "More states nix barriers to hepatitis C cure — but many people still don’t get treated",
+      "link": "https://marylandmatters.org/2026/11/30/repub/more-states-nix-barriers-to-hepatitis-c-cure-but-many-people-still-dont-get-treated/",
+      "description": "More states this year eased requirements for Medicaid patients to receive treatment to cure hepatitis C infections, though nearly a third of states, including Maryland, still require approval from insurance companies bef",
+      "pubDate": "2026-12-01T02:46:54.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "New protections for Maryland reptiles and amphibians could ban collection from the wild",
+      "link": "https://marylandmatters.org/2026/11/30/new-protections-for-maryland-reptiles-and-amphibians-could-ban-collection-from-the-wild/",
+      "description": "Maryland’s turtles have long been popular with collectors but that popularity, along with loss of habitat and other threats, has taken a toll on turtle populations, and state officials are eyeing changes to regulations o",
+      "pubDate": "2026-12-01T01:28:40.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Maryland gives watermen more time to remove crabbing gear after Thanksgiving storm",
+      "link": "https://marylandmatters.org/2026/11/30/maryland-crabbing-season-extension-thanksgiving-noreaster/",
+      "description": "Maryland gave watermen a four-day extension, through Friday, of the blue crab season after will a damaging Thanksgiving nor'easter hit right at the end of the typical season. The additional days give watermen time to pul",
+      "pubDate": "2026-11-30T20:02:13.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "Progressive groups call for ‘Day of Action’ to support Van Hollen for Senate majority leader",
+      "link": "https://marylandmatters.org/2026/11/29/progressive-groups-call-for-day-of-action-in-support-of-van-hollen-for-senate-majority-leader/",
+      "description": "A day before Democratic senators meet behind closed doors Tuesday to nominate the next Senate majority leader, some progressive groups are calling for a “National Day of Action” to support Maryland Sen. Chris Van Hollen",
+      "pubDate": "2026-11-30T00:00:26.000Z",
+      "source": "Maryland Matters",
+      "category": "Maryland Health"
+    },
+    {
+      "title": "US Supreme Court to weigh bans on AR-15s, similar guns in big Second Amendment case",
+      "link": "https://marylandmatters.org/2026/11/29/repub/us-supreme-court-to-weigh-bans-on-ar-15s-similar-guns-in-big-second-amendment-case/",
+      "description": "The Supreme Court will hear arguments Wednesday on a gun rights case that could sweep away the power of states and localities to prohibit popular models of firearms used in numerous mass shootings -- like Maryland's ban",
+      "pubDate": "2026-11-29T23:00:21.000Z",
+      "source": "Maryland Matters",
       "category": "Maryland Health"
     },
     {
@@ -27,36 +203,12 @@
       "category": "Maryland Health"
     },
     {
-      "title": "Our Patients May Already Be Using Peptides. Counseling Matters.",
-      "link": "https://www.medpagetoday.com/opinion/second-opinions/124036",
-      "description": "(MedPage Today) -- In October, HHS issued a policy under which licensed pharmacies can prepare compounded medications using six unapproved peptides: BPC-157, Epitalon, KPV, MOTS-c, Semax, and TB-500. Social media has be",
-      "pubDate": "2026-11-27T17:00:00.000Z",
-      "source": "MedPage Today",
-      "category": "Compounding"
-    },
-    {
       "title": "Marylanders lost more than $390 million to cybercrime in 2025. Here’s what FBI data shows.",
       "link": "https://marylandmatters.org/2026/11/26/marylanders-lost-more-than-390-million-to-cybercrime-in-2025-heres-what-fbi-data-shows/",
       "description": "Cybercrime complaints in Maryland rose 30% from 2024 to 2025, according to data from the FBI’s Internet Crime Complaint Center. Marylanders reported more than 19,000 cybercrimes in 2025 with losses totaling more than $39",
       "pubDate": "2026-11-26T23:05:35.000Z",
       "source": "Maryland Matters",
       "category": "Maryland Health"
-    },
-    {
-      "title": "<![CDATA[Across 3 Cities, Pharmacists Discuss Mapping Gaps in Medicare GLP-1 Bridge Access]]>",
-      "link": "https://www.pharmacytimes.com/view/across-3-cities-pharmacists-discuss-mapping-gaps-in-medicare-glp-1-bridge-access",
-      "description": "<![CDATA[Across 3 regional forums, pharmacists described how they are moving eligible individuals onto antiobesity medications through the Medicare GLP-1 Bridge and where those pathways still break down.]]>",
-      "pubDate": "2026-11-26T15:00:00.000Z",
-      "source": "Pharmacy Times",
-      "category": "GLP-1 & Weight"
-    },
-    {
-      "title": "<![CDATA[After SURPASS-CVOT, Pharmacists Drive Tirzepatide From Trial to Practice]]>",
-      "link": "https://www.pharmacytimes.com/view/after-surpass-cvot-pharmacists-drive-tirzepatide-from-trial-to-practice",
-      "description": "<![CDATA[SURPASS-CVOT data and tirzepatide’s new cardiovascular indication are shaping formulary decisions, multidisciplinary diabetes care, and how pharmacists can close persistent gaps in access and dosing.]]>",
-      "pubDate": "2026-11-26T14:30:00.000Z",
-      "source": "Pharmacy Times",
-      "category": "GLP-1 & Weight"
     },
     {
       "title": "Beus Harris steps down, Stanek steps up, Madaleno steps forward, in political notes",
@@ -73,38 +225,6 @@
       "pubDate": "2026-11-26T02:04:34.000Z",
       "source": "Maryland Matters",
       "category": "Maryland Health"
-    },
-    {
-      "title": "New Obesity Definition Flags More Adults at Dementia Risk",
-      "link": "https://www.medpagetoday.com/neurology/dementia/124069",
-      "description": "(MedPage Today) -- A new definition of obesity identified more adults with an increased risk of dementia compared with defining obesity by body mass index (BMI) alone, pooled data from two cohorts showed.\nUsing the Euro",
-      "pubDate": "2026-11-25T21:00:00.000Z",
-      "source": "MedPage Today",
-      "category": "GLP-1 & Weight"
-    },
-    {
-      "title": "<![CDATA[Pharmacists Help Turn Semaglutide&apos;s Expanding Evidence Into Real-World Results]]>",
-      "link": "https://www.pharmacytimes.com/view/pharmacists-help-turn-semaglutide-s-expanding-evidence-into-real-world-results",
-      "description": "<![CDATA[Panelists from 2 Pharmacy Times Clinical Forum discussions highlighted trial data behind semaglutide&apos;s weight-loss, cardiovascular, kidney, and liver indications.]]>",
-      "pubDate": "2026-11-25T17:19:19.000Z",
-      "source": "Pharmacy Times",
-      "category": "GLP-1 & Weight"
-    },
-    {
-      "title": "As GLP-1 Use Grows, Patients and Doctors Rethink Thanksgiving Dinner",
-      "link": "https://www.medpagetoday.com/endocrinology/obesity/124054",
-      "description": "(MedPage Today) -- For many people, Thanksgiving can feel like a competitive eating event. But for Kim Dillard Davis, one of millions of American adults who take prescribed GLP-1 receptor agonists, it is a day like any",
-      "pubDate": "2026-11-25T15:44:26.000Z",
-      "source": "MedPage Today",
-      "category": "GLP-1 & Weight"
-    },
-    {
-      "title": "<![CDATA[GLP-1 RA Adverse Effects: What Pharmacists Should Monitor]]>",
-      "link": "https://www.pharmacytimes.com/view/glp-1-ra-adverse-effects-what-pharmacists-should-monitor",
-      "description": "<![CDATA[Experts outline GI counseling, red-flag symptoms, blood pressure medication review, and muscle and bone loss in patients taking GLP-1 receptor agonists.]]>",
-      "pubDate": "2026-11-25T14:11:00.000Z",
-      "source": "Pharmacy Times",
-      "category": "GLP-1 & Weight"
     },
     {
       "title": "Marylanders face nation&#8217;s lowest average cost for ACA marketplace premiums, analysis shows",
@@ -129,22 +249,6 @@
       "pubDate": "2026-11-25T00:25:38.000Z",
       "source": "Maryland Matters",
       "category": "Maryland Health"
-    },
-    {
-      "title": "STAT+: Alaskan hospitals use AI to improve stroke care, peptides go mainstream, and RSNA 2026",
-      "link": "https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/?utm_campaign=rss",
-      "description": "In this edition of STAT Health Tech: Alaskan hospitals using AI to improve stroke care, a look ahead at RSNA 2026, and peptides go mainstream.",
-      "pubDate": "2026-11-24T14:19:30.000Z",
-      "source": "STAT News",
-      "category": "Peptides"
-    },
-    {
-      "title": "Menopause hormone therapy med popularity increases 141% compared to previous years",
-      "link": "https://www.statnews.com/2026/11/24/health-news-menopause-hormone-therapy-med-popularity-increases-141-percent/?utm_campaign=rss",
-      "description": "In June 2026, 4.9M menopause hormone therapy medications were dispensed to cisgender women in the U.S. between the ages of 40 and 74.",
-      "pubDate": "2026-11-24T14:15:03.000Z",
-      "source": "STAT News",
-      "category": "Hormones"
     },
     {
       "title": "Pennsylvania health officials report ninth measles-related death",
@@ -203,14 +307,6 @@
       "category": "Maryland Health"
     },
     {
-      "title": "<![CDATA[The Future of Obesity Care Pushing Beyond GLP-1 Drugs Alone]]>",
-      "link": "https://www.drugtopics.com/view/the-future-of-obesity-care-pushing-beyond-glp-1-drugs-alone",
-      "description": "<![CDATA[At ObesityWeek 2026, experts called GLP-1s a valuable tool and looked at what else patients need for lasting health, from new therapies to coverage and prevention.]]>",
-      "pubDate": "2026-11-20T16:00:00.000Z",
-      "source": "Drug Topics",
-      "category": "GLP-1 & Weight"
-    },
-    {
       "title": "An eighth person has died with measles in Pennsylvania, Health Department says",
       "link": "https://marylandmatters.org/2026/11/19/repub/an-eighth-person-has-died-with-measles-in-pennsylvania-health-department-says/",
       "description": "An unvaccinated person died with measles in Pennsylvania's Clinton County, marking the eighth measles-associated death in the commonwealth this year, according to the state Department of Health. Maryland still has no dea",
@@ -225,102 +321,6 @@
       "pubDate": "2026-11-19T22:32:55.000Z",
       "source": "Maryland Matters",
       "category": "Maryland Health"
-    },
-    {
-      "title": "<![CDATA[How Pharmacists Can Address Curiosity Surrounding Peptides]]>",
-      "link": "https://www.drugtopics.com/view/how-pharmacists-can-address-curiosity-surrounding-peptides",
-      "description": "<![CDATA[As patients and prescribers flood pharmacies with peptide questions, an expert explains how pharmacists can turn confusion into counseling.]]>",
-      "pubDate": "2026-11-19T19:30:00.000Z",
-      "source": "Drug Topics",
-      "category": "Peptides"
-    },
-    {
-      "title": "‘Never should have happened’: UMd freshman released from immigration detention",
-      "link": "https://marylandmatters.org/2026/11/19/never-should-have-happened-umd-freshman-released-from-immigration-detention/",
-      "description": "The 19-year-old University of Maryland student arrested by immigration enforcement officials earlier this month was back in Maryland Wednesday after being released from ICE custody in a Louisiana detention facility.",
-      "pubDate": "2026-11-19T09:51:02.000Z",
-      "source": "Maryland Matters",
-      "category": "Maryland Health"
-    },
-    {
-      "title": "Alsobrooks backing Schumer over Van Hollen in race for Senate majority leader",
-      "link": "https://marylandmatters.org/2026/11/19/alsobrooks-backing-schumer-over-van-hollen-in-race-for-senate-majority-leader/",
-      "description": "Sen. Angela Alsobrooks (D-Md.) said she remains friends with senior Maryland Sen. Chris Van Hollen (D), but she will support current Senate Minority Leader Chuck Schumer (D-N.Y.) as Democratic leader in January, when Dem",
-      "pubDate": "2026-11-19T05:37:36.000Z",
-      "source": "Maryland Matters",
-      "category": "Maryland Health"
-    },
-    {
-      "title": "Chamber report calls for fixing budget woes with improved business climate",
-      "link": "https://marylandmatters.org/2026/11/19/chamber-report-calls-for-fixing-budget-woes-with-improved-business-climate/",
-      "description": "Maryland's ongoing budget issues are linked to an economy that lags behind the nation over the last decade. A forthcoming report from an arm of the Maryland Chamber of Commerce argues that an improved business climate wi",
-      "pubDate": "2026-11-19T05:01:55.000Z",
-      "source": "Maryland Matters",
-      "category": "Maryland Health"
-    },
-    {
-      "title": "<![CDATA[How Peptides Are Becoming Tools for the Future of Care Delivery]]>",
-      "link": "https://www.drugtopics.com/view/how-peptides-are-becoming-tools-for-the-future-of-care-delivery",
-      "description": "<![CDATA[Despite conflicting opinions regarding safety, experts are exploring peptides for uses that run the gamut of patients’ clinical care.]]>",
-      "pubDate": "2026-11-18T14:35:00.000Z",
-      "source": "Drug Topics",
-      "category": "Peptides"
-    },
-    {
-      "title": "Maryland&#8217;s 1.15 million family caretakers need more support, advocates say",
-      "link": "https://marylandmatters.org/2026/11/18/marylands-1-15-million-family-caretakers-need-more-support-advocates-say/",
-      "description": "Advocates say that Maryland’s family caregivers need more support as they take on economic and emotional tolls while providing billions in unpaid labor helping family members through chronic conditions, injuries and othe",
-      "pubDate": "2026-11-18T10:22:57.000Z",
-      "source": "Maryland Matters",
-      "category": "Maryland Health"
-    },
-    {
-      "title": "Baltimore County schools, police sued for AI software &#8216;bag of chips&#8217; mistake",
-      "link": "https://marylandmatters.org/2026/11/18/baltimore-county-schools-police-sued-for-ai-software-bag-of-chips-mistake/",
-      "description": "After an AI program mistakenly identified a Baltimore County high school student's bag of chips as a gun, county police and school officials turned that mistake into a \"terrifying\" and \"life-threatening\" encounter for th",
-      "pubDate": "2026-11-18T09:53:25.000Z",
-      "source": "Maryland Matters",
-      "category": "Maryland Health"
-    },
-    {
-      "title": "Maryland, Virginia join other states hoping to land new Space Academy",
-      "link": "https://marylandmatters.org/2026/11/17/maryland-virginia-join-other-states-hoping-to-land-new-space-academy/",
-      "description": "Maryland and Virginia this week joined the competition to be the home of the planned U.S. Space Academy, with the two governors touting their states as the best fit for the new service academy and offering locations near",
-      "pubDate": "2026-11-18T01:36:37.000Z",
-      "source": "Maryland Matters",
-      "category": "Maryland Health"
-    },
-    {
-      "title": "Supreme Court won&#8217;t take up Maryland gun rights case",
-      "link": "https://marylandmatters.org/2026/11/17/supreme-court-rejects-maryland-gun-case/",
-      "description": "The U.S. Supreme Court on Monday let stand a lower court's ruling that upheld the Maryland law placing restrictions on carrying guns in \"sensitive places\" frequented by the public, including state parks, amusement parks",
-      "pubDate": "2026-11-17T05:04:05.000Z",
-      "source": "Maryland Matters",
-      "category": "Maryland Health"
-    },
-    {
-      "title": "Maryland Democrats celebrate election victories at state, county levels",
-      "link": "https://marylandmatters.org/2026/11/17/maryland-democrats-celebrate-election-victories-at-state-county-levels/",
-      "description": "Gov. Wes Moore (D) said the overwhelming Democratic victories in this month's elections \"speak for themselves\" -- but that didn't stop state Democrats from speaking about them anyway Monday, when they boasted about flipp",
-      "pubDate": "2026-11-17T05:00:46.000Z",
-      "source": "Maryland Matters",
-      "category": "Maryland Health"
-    },
-    {
-      "title": "Officials give final OK to limit state health plan spending on Ozempic, Jardiance",
-      "link": "https://marylandmatters.org/2026/11/16/officials-give-final-approval-to-limit-spending-on-ozempic-jardiance-in-state-health-plans/",
-      "description": "State officials gave final approval Monday to regulations that cap how much state and local governments are willing to pay for two high-cost drugs by setting “upper payment limits” on treatments for Type 2 diabetes and o",
-      "pubDate": "2026-11-17T01:20:30.000Z",
-      "source": "Maryland Matters",
-      "category": "GLP-1 & Weight"
-    },
-    {
-      "title": "<![CDATA[What Pharmacists Should Know About Shifting Peptide Policy]]>",
-      "link": "https://www.drugtopics.com/view/what-pharmacists-should-know-about-shifting-peptide-policy",
-      "description": "<![CDATA[With patients buying gray-market peptides, HHS’s draft policy aims to reunite prescribers, patients, and pharmacists around these emerging products.]]>",
-      "pubDate": "2026-11-16T17:45:00.000Z",
-      "source": "Drug Topics",
-      "category": "Peptides"
     }
   ]
 }
